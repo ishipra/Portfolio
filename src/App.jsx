@@ -274,7 +274,7 @@ export default function Portfolio() {
               </div>
             </div>
             <div style={{ width:176, height:176, borderRadius:"50%", border:`3px solid ${C.blue}44`, animation:"float 4s ease-in-out infinite", flexShrink:0, boxShadow:`0 0 48px ${C.blue}1a`, overflow:"hidden" }}>
-              <img src="/pfp.jpeg" alt="Shipra Sharma" style={{ width:"100%", height:"100%", objectFit:"cover", objectPosition:"center top" }} />
+              <img src="/shipra.png" alt="Shipra Sharma" style={{ width:"100%", height:"100%", objectFit:"cover", objectPosition:"center top" }} />
             </div>
           </div>
           <div style={{ marginTop:60, display:"grid", gridTemplateColumns:"repeat(3,1fr)", gap:14 }}>
