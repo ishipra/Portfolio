@@ -19,9 +19,9 @@ const C = {
 
 const TECH_SKILLS = {
   Languages:      ["JavaScript", "TypeScript", "Python", "Java", "HTML", "CSS"],
-  "Frameworks & Libraries": ["React.js", "Node.js", "Express.js", "Next.js", "Angular 19", "Spring Boot", "Flask", "Tailwind CSS", "Bootstrap"],
-  Databases:      ["MongoDB Atlas", "MySQL", "PostgreSQL", "SQLite"],
-  "AI / ML":      ["NumPy", "Pandas", "Scikit-learn", "Matplotlib", "Jupyter Notebook", "REST AI APIs"],
+  "Frameworks & Libraries": ["React.js", "Node.js", "Express.js", "Next.js", "Angular 19", "Flask", "Tailwind CSS", "Bootstrap"],
+  Databases:      ["MongoDB Atlas", "MySQL", "SQLite"],
+  "AI / ML":      ["NumPy", "Pandas", "Scikit-learn", "Matplotlib", "Jupyter Notebook"],
   "Cloud & DevOps": ["Docker", "Vercel", "Render", "Git", "GitHub", "Postman", "REST API", "MongoDB Compass"],
 };
 
@@ -263,7 +263,7 @@ export default function Portfolio() {
                 Hi, I'm<br/><span style={{ color:C.blue }}>Shipra Sharma</span>
               </h1>
               <div style={{ fontSize:21, fontWeight:400, color:C.greyMid, marginBottom:28, minHeight:34 }}>
-                <TypeWriter words={["MERN Stack Developer","Full-Stack Builder","Open Source Contributor","AI/ML Enthusiast","Cloud-Ready Developer"]} />
+                <TypeWriter words={["Software Developer","Full-Stack Builder","Open Source Contributor","AI/ML Enthusiast","Cloud-Ready Developer"]} />
               </div>
               <p style={{ fontSize:16, color:C.greyMid, lineHeight:1.88, maxWidth:520, marginBottom:36 }}>
                 CS undergrad at COER University with production internship experience at SIS Prosegur. I build real-time, secure web apps — from REST APIs to polished frontends — and I'm expanding into AI/ML and cloud.
@@ -302,7 +302,7 @@ export default function Portfolio() {
                 I'm now expanding into <span style={{ color:C.grey, fontWeight:600 }}>AI/ML and cloud computing</span>, integrating intelligent features and cloud-native deployment into my projects.
               </p>
               <div style={{ marginTop:28, display:"flex", gap:12, flexWrap:"wrap" }}>
-                {["Full-Stack Dev","REST APIs","Open Source","AI/ML","Cloud","Spring Boot"].map(t => (
+                {["Full-Stack Dev","REST APIs","Open Source","AI/ML","Cloud"].map(t => (
                   <span key={t} style={{ background:C.blueDim, color:C.blue, border:`1px solid ${C.blueDimB}`, borderRadius:20, padding:"4px 13px", fontSize:12, fontWeight:600 }}>{t}</span>
                 ))}
               </div>
@@ -432,10 +432,10 @@ export default function Portfolio() {
               </div>
               <div style={{ flex:1 }}>
                 <h3 style={{ fontFamily:"'Plus Jakarta Sans',sans-serif", fontWeight:700, fontSize:21, color:C.grey, marginBottom:6 }}>Shipra Sharma — Resume</h3>
-                <p style={{ fontSize:14, color:C.greyMid, marginBottom:4 }}>Full-Stack Developer · Angular · Node.js · Spring Boot · REST APIs</p>
+                <p style={{ fontSize:14, color:C.greyMid, marginBottom:4 }}>Full-Stack Developer · Angular · Node.js · REST APIs</p>
                 <p style={{ fontSize:12, color:C.greyDim, marginBottom:22 }}>Updated 2026 · 1 page · PDF</p>
                 <div style={{ display:"flex", gap:12 }}>
-                  <a href="/SHIPRA_SHARMA.pdf" download style={btnP}>⬇ Download Resume</a>
+                  <a href="/SHIPRA CV5.pdf" download style={btnP}>⬇ Download Resume</a>
                   <button style={btnO} onClick={() => scrollTo("Contact")}>Contact Me</button>
                 </div>
               </div>
@@ -443,7 +443,7 @@ export default function Portfolio() {
           </Anim>
           <Anim delay={0.2}>
             <div style={{ marginTop:14, background:C.surface, border:`1px solid ${C.border}`, borderRadius:14, padding:18, display:"flex", gap:24, flexWrap:"wrap" }}>
-              {[["💼","Open to","Internships & FTE"],["⏰","Availability","Immediate"],["🌍","Mode","Remote / Hybrid / Onsite"],["📍","Location","Delhi, India"]].map(([e,k,v]) => (
+              {[["💼","Open to","Job roles"],["⏰","Availability","Immediate"],["🌍","Mode","Remote / Hybrid / Onsite"],["📍","Location","Delhi, India"]].map(([e,k,v]) => (
                 <div key={k} style={{ display:"flex", gap:10, alignItems:"center" }}>
                   <span style={{ fontSize:17 }}>{e}</span>
                   <div>
@@ -511,7 +511,7 @@ export default function Portfolio() {
                 <div style={{ background:C.blue, borderRadius:14, padding:22, color:"#fff" }}>
                   <div style={{ fontSize:19, marginBottom:7 }}>🚀</div>
                   <div style={{ fontFamily:"'Plus Jakarta Sans',sans-serif", fontWeight:700, fontSize:17, marginBottom:7 }}>Looking for an intern?</div>
-                  <p style={{ fontSize:13.5, opacity:0.88, lineHeight:1.78, marginBottom:16 }}>Actively seeking internship roles in full-stack, AI/ML, and cloud development. Available immediately.</p>
+                  <p style={{ fontSize:13.5, opacity:0.88, lineHeight:1.78, marginBottom:16 }}>Actively seeking Software Developer roles in full-stack, AI/ML, and cloud development. Available immediately.</p>
                   <a href="mailto:ishiprasharma202@gmail.com?subject=Internship%20Opportunity" style={{ background:"#fff", color:C.blue, borderRadius:8, padding:"9px 16px", fontFamily:"inherit", fontSize:13, fontWeight:700, cursor:"pointer", textDecoration:"none", display:"inline-block" }}>Reach Out →</a>
                 </div>
               </div>
